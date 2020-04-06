@@ -1,5 +1,5 @@
 **Getting Started**
-* [Installation](install)
+* [Install](install)
 * [Examples](examples)
 * [FAQ](frequently-asked-questions)
 * [Configuration](configuration)
