@@ -4,6 +4,6 @@
 * FAQ
 * Configuration
 
-### Documentation
+**Documentation**
 * UdonSharp API
 * VRChat API
