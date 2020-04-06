@@ -1,1 +1,1 @@
-TODO: Install UdonSharp
+TODO: How to get started with Udon#
