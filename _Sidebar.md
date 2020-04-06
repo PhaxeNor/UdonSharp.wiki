@@ -1,5 +1,5 @@
 **Getting Started**
-* [Home]()
+* [Home](home)
 * [Setup](setup)
 * [Examples](examples)
 * [Configuration](configuration)
