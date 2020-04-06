@@ -2,7 +2,7 @@
 * [Install](install)
 * [Getting Started](getting-started)
 * [FAQ](faq)
-* [Configuration](configuration
+* [Configuration](configuration)
 
 **Documentation**
 * UdonSharp API
