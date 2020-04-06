@@ -1,6 +1,6 @@
 <!--
-### <Question>
-<Answer>
+### <Title>
+<Text/Code>
 -->
 
 ### Examples
