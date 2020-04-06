@@ -11,9 +11,9 @@
 
 **Getting started**
 
-**1.** Make a new object in your scene
-**2.** Add an Udon Behaviour component to your object
-**3.** Below the "New Program" button click the dropdown and select "Udon C# Program Asset"
-**4.** Now click the New Program button, this will create a new UdonSharp program asset for you
-**5.** Click the Create Script button and choose a save destination and name for the script.
-**6.** This will create a template script that's ready for you to start working on, open the script in your editor of choice and start programming
+1. Make a new object in your scene
+2. Add an Udon Behaviour component to your object
+3. Below the "New Program" button click the dropdown and select "Udon C# Program Asset"
+4. Now click the New Program button, this will create a new UdonSharp program asset for you
+5. Click the Create Script button and choose a save destination and name for the script.
+6. This will create a template script that's ready for you to start working on, open the script in your editor of choice and start programming
