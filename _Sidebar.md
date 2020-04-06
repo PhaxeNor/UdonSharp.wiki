@@ -1,8 +1,8 @@
 **Getting Started**
 * [Setup](setup)
 * [Examples](examples)
-* [FAQ](frequently-asked-questions)
 * [Configuration](configuration)
+* [FAQ](frequently-asked-questions)
 
 **Documentation**
 * UdonSharp API
