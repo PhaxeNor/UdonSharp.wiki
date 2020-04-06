@@ -1,9 +1,9 @@
-# Getting Started
+## Getting Started
 * Install
 * Start
 * FAQ
 * Configuration
 
-# Documentation
+## Documentation
 * UdonSharp API
 * VRChat API
