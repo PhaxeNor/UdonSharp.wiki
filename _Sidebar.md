@@ -1,6 +1,6 @@
 **Getting Started**
 * Install
-* [Getting Started](/Getting-Started)
+* [Getting Started](Getting-Started)
 * FAQ
 * Configuration
 
