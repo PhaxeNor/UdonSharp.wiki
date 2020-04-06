@@ -1,6 +1,4 @@
 <!--
-
----
 ### <Question>
 <Answer>
 -->
