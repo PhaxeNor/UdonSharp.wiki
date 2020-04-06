@@ -9,7 +9,7 @@
 ---
 
 ### Spinning Cube
-`
+```cs
 using UnityEngine;
 using UdonSharp;
 
@@ -20,4 +20,4 @@ public class RotatingCubeBehaviour : UdonSharpBehaviour
         transform.Rotate(Vector3.up, 90f * Time.deltaTime);
     }
 }
-`
+```
