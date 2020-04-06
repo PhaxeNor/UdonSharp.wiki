@@ -1,8 +1,7 @@
 **Requirements**
-- Unity 2018.4.14 or greater
-- VRCSDK3
-- UdonSDK
-- The latest release of UdonSharp
+- [Unity 2018.4.20f1](https://unity3d.com/get-unity/download/archive)
+- [VRCSDK3](https://vrchat.com/home/download)
+- [UdonSharp](https://github.com/Merlin-san/UdonSharp/releases)
 
 **Installation**
 
