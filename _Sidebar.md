@@ -1,6 +1,6 @@
 **Getting Started**
 * [Install](install)
-* [Getting Started](getting-started)
+* [Examples](examples)
 * [FAQ](faq)
 * [Configuration](configuration)
 
