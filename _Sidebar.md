@@ -1,6 +1,6 @@
 **Getting Started**
 * Install
-* Start
+* Getting Started
 * FAQ
 * Configuration
 
