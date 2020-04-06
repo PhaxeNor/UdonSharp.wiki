@@ -6,7 +6,7 @@
 
 **Installation**
 
-- Read the getting started with Udon official thread https://ask.vrchat.com/t/getting-started-with-udon/80 this has basic installation instructions for Udon.
+- Read the [Getting Started With Udon](https://ask.vrchat.com/t/getting-started-with-udon/80) official thread, this has basic installation instructions for Udon.
 - Install the latest version of the VRCSDK3 and UdonSDK linked on the getting started thread. Make sure to install VRCSDK3 first.
 - Get the latest release of UdonSharp from here and install it to your project.
 
