@@ -3,7 +3,6 @@
 <Text/Code>
 -->
 
-### Examples
 * [Spinning Cube](#spinning-cube)
 
 ---
